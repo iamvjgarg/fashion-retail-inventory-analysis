@@ -59,8 +59,6 @@ The project uses four interconnected datasets:
 - Traditional Stitched Wear
 - Women's Tops
 
-*Note: The dataset is synthetically generated for learning and portfolio purposes. It does not contain actual customer or business transaction records.*
-
 ## 🔍 Analysis Performed
 
 ### 1. Excel Analysis
@@ -136,7 +134,6 @@ The analysis is designed to help a boutique owner:
 - Monitor the value of unsold inventory.
 - Make more informed purchasing and stock-management decisions.
 
-*Actual findings and numerical insights will be added after reviewing the final analysis results.*
 
 ## 📈 Business Value
 
