@@ -1,5 +1,5 @@
-CREATE DATABASE thethreadaffair_inventory;
-USE thethreadaffair_inventory;
+CREATE DATABASE fashion_retail_inventory;
+USE fashion_retail_inventory;
 
 -- 1. PRODUCTS TABLE
 
@@ -127,7 +127,6 @@ LEFT JOIN (
     
 -- Top 4 Selling Products
 SELECT
-    p.Product_ID,
     p.Product_Name,
     p.Category,
     SUM(s.Quantity_Sold) AS Total_Units_Sold,
@@ -139,7 +138,6 @@ INNER JOIN sales s
     ON p.Product_ID = s.Product_ID
 
 GROUP BY
-    p.Product_ID,
     p.Product_Name,
     p.Category
 
@@ -150,7 +148,6 @@ LIMIT 4;
 
 -- Least 4 selling products
 SELECT
-    p.Product_ID,
     p.Product_Name,
     p.Category,
     COALESCE(SUM(s.Quantity_Sold), 0) AS Total_Units_Sold,
@@ -162,7 +159,6 @@ LEFT JOIN sales s
     ON p.Product_ID = s.Product_ID
 
 GROUP BY
-    p.Product_ID,
     p.Product_Name,
     p.Category
 
@@ -283,7 +279,8 @@ WHERE
         + COALESCE(p.Total_Purchased, 0)
         - COALESCE(s.Total_Sold, 0)
     ) > 0
-
+    AND COALESCE(s.Total_Sold, 0)
+        / (COALESCE(oi.Opening_Stock_Quantity, 0) + COALESCE(p.Total_Purchased, 0)) < 0.30
 ORDER BY
     Current_Stock DESC;
     
@@ -302,14 +299,11 @@ SELECT
         - COALESCE(s.Total_Sold, 0)
     ) AS Current_Stock,
 
-    CASE
-        WHEN COALESCE(p.Total_Purchased, 0) = 0 THEN NULL
-        ELSE ROUND(
-            COALESCE(s.Total_Sold, 0) * 100.0
-            / p.Total_Purchased,
-            2
-        )
-    END AS Purchase_Sell_Through_Percentage
+    ROUND(
+        COALESCE(s.Total_Sold, 0) * 100.0
+        / (COALESCE(oi.Opening_Stock_Quantity, 0) + COALESCE(p.Total_Purchased, 0)),
+        2
+    ) AS Sell_Through_Percentage
 
 FROM products pr
 
@@ -332,7 +326,7 @@ WHERE
     COALESCE(p.Total_Purchased, 0) > 0
 
 ORDER BY
-    Purchase_Sell_Through_Percentage ASC,
+        Sell_Through_Percentage ASC,
     Current_Stock DESC;
 
 
