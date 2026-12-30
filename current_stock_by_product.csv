@@ -1,0 +1,37 @@
+Product_ID,Product_Name,Category,Cost_Price_INR,Opening_Stock_Quantity,Opening_Stock_Value_INR,Quantity_Purchased,Quantity_Sold,Current_Stock,Current_Inventory_Value_INR
+SKU001,Classic Cotton Tee,T-Shirts,250,10,2500,46,53,3,750
+SKU002,Classic Cotton Tee,T-Shirts,250,10,2500,79,53,36,9000
+SKU003,Classic Cotton Tee,T-Shirts,250,9,2250,91,53,47,11750
+SKU004,Classic Cotton Tee,T-Shirts,250,9,2250,47,44,12,3000
+SKU005,Classic Cotton Tee,T-Shirts,250,14,3500,49,53,10,2500
+SKU006,Printed Casual Shirt,Shirts,450,10,4500,87,69,28,12600
+SKU007,Printed Casual Shirt,Shirts,450,8,3600,74,43,39,17550
+SKU008,Printed Casual Shirt,Shirts,450,8,3600,64,69,3,1350
+SKU009,Printed Casual Shirt,Shirts,450,11,4950,54,27,38,17100
+SKU010,Printed Casual Shirt,Shirts,450,8,3600,71,36,43,19350
+SKU011,Slim Fit Denim Jeans,Jeans,650,10,6500,48,44,14,9100
+SKU012,Slim Fit Denim Jeans,Jeans,650,14,9100,52,31,35,22750
+SKU013,Slim Fit Denim Jeans,Jeans,650,10,6500,47,25,32,20800
+SKU014,Slim Fit Denim Jeans,Jeans,650,12,7800,53,27,38,24700
+SKU015,Slim Fit Denim Jeans,Jeans,650,10,6500,47,32,25,16250
+SKU016,Formal Cotton Trousers,Trousers,500,14,7000,54,27,41,20500
+SKU017,Formal Cotton Trousers,Trousers,500,8,4000,57,46,19,9500
+SKU018,Formal Cotton Trousers,Trousers,500,13,6500,64,31,46,23000
+SKU019,Formal Cotton Trousers,Trousers,500,11,5500,57,34,34,17000
+SKU020,Everyday Cotton Kurta,Kurtas,400,12,4800,54,37,29,11600
+SKU021,Everyday Cotton Kurta,Kurtas,400,8,3200,113,12,109,43600
+SKU022,Everyday Cotton Kurta,Kurtas,400,11,4400,121,11,121,48400
+SKU023,Everyday Cotton Kurta,Kurtas,400,8,3200,92,12,88,35200
+SKU024,Everyday Cotton Kurta,Kurtas,400,12,4800,100,11,101,40400
+SKU025,Printed Casual Dress,Dresses,550,10,5500,87,11,86,47300
+SKU026,Printed Casual Dress,Dresses,550,14,7700,134,5,143,78650
+SKU027,Printed Casual Dress,Dresses,550,13,7150,103,13,103,56650
+SKU028,Printed Casual Dress,Dresses,550,12,6600,104,16,100,55000
+SKU029,Woollen Sweater,Sweaters,600,14,8400,116,13,117,70200
+SKU030,Woollen Sweater,Sweaters,600,10,6000,91,1,100,60000
+SKU031,Woollen Sweater,Sweaters,600,12,7200,141,8,145,87000
+SKU032,Woollen Sweater,Sweaters,600,9,5400,149,4,154,92400
+SKU033,Casual Winter Jacket,Jackets,900,13,11700,158,5,166,149400
+SKU034,Casual Winter Jacket,Jackets,900,8,7200,88,3,93,83700
+SKU035,Casual Winter Jacket,Jackets,900,8,7200,149,5,152,136800
+SKU036,Casual Winter Jacket,Jackets,900,13,11700,123,6,130,117000

@@ -1,0 +1,17 @@
+Product_ID,Product_Name,Category,Cost_Price_INR,Opening_Stock_Quantity,Opening_Stock_Value_INR,Total_Units_Purchased,Total_Units_Sold,Current_Stock,Current_Inventory_Value_INR,Sell_Through_Percentage
+SKU033,Casual Winter Jacket,Jackets,900,13,11700,158,5,166,149400,2.92
+SKU035,Casual Winter Jacket,Jackets,900,8,7200,149,5,152,136800,3.18
+SKU036,Casual Winter Jacket,Jackets,900,13,11700,123,6,130,117000,4.41
+SKU032,Woollen Sweater,Sweaters,600,9,5400,149,4,154,92400,2.53
+SKU031,Woollen Sweater,Sweaters,600,12,7200,141,8,145,87000,5.23
+SKU034,Casual Winter Jacket,Jackets,900,8,7200,88,3,93,83700,3.12
+SKU026,Printed Casual Dress,Dresses,550,14,7700,134,5,143,78650,3.38
+SKU029,Woollen Sweater,Sweaters,600,14,8400,116,13,117,70200,10.0
+SKU030,Woollen Sweater,Sweaters,600,10,6000,91,1,100,60000,0.99
+SKU027,Printed Casual Dress,Dresses,550,13,7150,103,13,103,56650,11.21
+SKU028,Printed Casual Dress,Dresses,550,12,6600,104,16,100,55000,13.79
+SKU022,Everyday Cotton Kurta,Kurtas,400,11,4400,121,11,121,48400,8.33
+SKU025,Printed Casual Dress,Dresses,550,10,5500,87,11,86,47300,11.34
+SKU021,Everyday Cotton Kurta,Kurtas,400,8,3200,113,12,109,43600,9.92
+SKU024,Everyday Cotton Kurta,Kurtas,400,12,4800,100,11,101,40400,9.82
+SKU023,Everyday Cotton Kurta,Kurtas,400,8,3200,92,12,88,35200,12.0
