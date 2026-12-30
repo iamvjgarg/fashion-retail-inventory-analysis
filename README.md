@@ -1,16 +1,16 @@
-# 👗 The Thread Affair – Women's Fashion Boutique | Inventory & Sales Analysis
+# 👗 Fashion Retail Inventory & Sales Analysis
 
 ## 📌 Project Overview
 
-**The Thread Affair** is a data analytics project focused on analysing inventory management and sales performance for a small women's fashion boutique.
+This project analyses inventory and sales for a small fashion retail store selling men's, women's and unisex clothing. It covers 12 months, from November 2025 to October 2026.
 
-The project explores how inventory and sales data can help identify slow-moving products, potential overstock, and money tied up in unsold inventory.
+It identifies slow-moving products, potential overstock and the money tied up in unsold stock.
 
-The analysis is based on a simulated boutique dataset, designed around realistic small-retail operations and women's clothing categories.
+> **Note:** The dataset is synthetic. I generated it with Python Faker for learning and portfolio purposes. It does not contain real customer or business records.
 
 ## 🎯 Business Problem
 
-Excess inventory and unsold clothing can significantly affect a boutique's profitability and cash flow.
+Excess inventory and unsold clothing can significantly affect a store's profitability and cash flow.
 
 This project aims to answer important business questions:
 
@@ -18,7 +18,7 @@ This project aims to answer important business questions:
 - Which clothing categories generate the highest revenue?
 - How much inventory is currently available?
 - Which products have high remaining stock?
-- Which products have low purchase sell-through?
+- Which products have low sell-through?
 - How much money is tied up in potential overstock?
 
 ## 🎯 Project Objectives
@@ -34,9 +34,9 @@ This project aims to answer important business questions:
 
 | Tool | Purpose |
 |---|---|
-| Microsoft Excel | Data cleaning, relationships, PivotTables and initial analysis |
+| Microsoft Excel | Data model, Power Pivot measures and PivotTables |
 | MySQL | Database creation, data management and SQL analysis |
-| Python | Data analysis, validation and calculations using Pandas and NumPy |
+| Python | Data checks, analysis and CSV export using Pandas |
 | Power BI | Interactive dashboard and data visualisation |
 
 ## 📂 Dataset Description
@@ -51,31 +51,32 @@ The project uses four interconnected datasets:
 | Sales | Sales transactions, quantities, discounts and revenue |
 
 **Product categories include:**
-- Kurtis
+- T-Shirts
+- Shirts
+- Jeans
+- Trousers
+- Kurtas
 - Dresses
-- Ethnic Suits
-- Winter Wear
-- Festive Wear
-- Traditional Stitched Wear
-- Women's Tops
+- Sweaters
+- Jackets
 
 ## 🔍 Analysis Performed
 
 ### 1. Excel Analysis
-- Data cleaning and preparation.
+- Data loading and preparation.
 - Data model relationships.
 - KPI calculations.
 - Best-selling and least-selling product analysis.
 - Category-wise sales performance.
 - Inventory and potential overstock analysis.
-- PivotTables, PivotCharts and slicers.
+- PivotTables and Power Pivot measures.
 
 ### 2. SQL Analysis – MySQL
 - Database and table creation.
 - Primary and foreign key relationships.
 - Data aggregation using SUM and GROUP BY.
 - Data joining using INNER JOIN and LEFT JOIN.
-- Top 5 best-selling and least-selling products.
+- Top 4 best-selling and least-selling products.
 - Category-wise sales analysis.
 - Current stock calculations.
 - Potential overstock identification.
@@ -86,7 +87,7 @@ The project uses four interconnected datasets:
 - Inventory calculations.
 - Product-wise and category-wise sales analysis.
 - Potential overstock analysis.
-- Purchase sell-through calculations.
+- Sell-through calculations.
 - Data validation.
 - Exporting analysis results into CSV files.
 
@@ -97,11 +98,13 @@ The final interactive report contains two pages.
 **Page 1 – Inventory & Sales Performance Overview**
 
 - Total Units Purchased
+- Total Sales Revenue
 - Total Units Sold
 - Current Stock
 - Current Inventory Value
 - Category-wise Sales Revenue
-- Top 5 Best-Selling Products
+- Monthly Revenue Trend
+- Top 4 Best-Selling Products
 - Category and Season slicers
 
 **Page 2 – Overstock & Inventory Risk Analysis**
@@ -109,50 +112,65 @@ The final interactive report contains two pages.
 - Potential Overstock Units
 - Potential Overstock Value
 - Potential Overstock by Product
-- Products with Low Purchase Sell-Through
+- Sell-Through % by Product
+- Stock Summary by Product
 - Category and Season slicers
+
+### How overstock is defined
+
+- **Sell-through %** = units sold ÷ (opening stock + units purchased)
+- **Potential overstock** = products with stock remaining and sell-through below 30%, checked for each size (SKU)
 
 ## 📊 Power BI Dashboard Preview
 
 ### Page 1 – Inventory & Sales Performance Overview
 
-<img width="1402" height="801" alt="1" src="https://github.com/user-attachments/assets/ec013bca-0173-42b0-868a-b9d374a75c3b" />
-
+![Sales overview](dashboard_page1.png)
 
 ### Page 2 – Overstock & Inventory Risk Analysis
 
-<img width="1402" height="801" alt="2" src="https://github.com/user-attachments/assets/24a81b9f-68d9-4b2f-b5e2-2cc4a759d66d" />
+![Overstock analysis](dashboard_page2.png)
 
+## 💡 Key Findings
 
-## 💡 Key Business Insights
+- **Total revenue was ₹7.91 lakh** from 970 units sold.
+- **Shirts and jeans brought in 49% of revenue.**
+- **Potential overstock is ₹12.02 lakh**, which is 82% of the total inventory value. It sits in 16 of the 36 SKUs.
+- **Winter wear is the biggest risk.** Jackets and sweaters hold 54% of the inventory value, but sold only 45 units in 12 months.
+- **Winter stock was bought too late.** The store bought 399 winter units in February and March 2026, costing ₹2.88 lakh, and sold only 1 in those two months.
 
-The analysis is designed to help a boutique owner:
+## ✅ Recommendations
 
-- Understand which clothing categories perform better.
-- Identify products that require closer inventory monitoring.
-- Reduce unnecessary purchasing of slow-moving products.
-- Monitor the value of unsold inventory.
-- Make more informed purchasing and stock-management decisions.
-
+- Stop buying winter wear after January.
+- Clear the existing jackets and sweaters before placing new orders.
+- Buy fewer dresses and kurtas in the sizes with low sell-through.
+- Review sell-through every month before reordering.
 
 ## 📈 Business Value
 
 This project demonstrates how data analytics can support small retail businesses in making better inventory decisions.
 
-By combining sales and purchase information with current stock calculations, boutique owners can identify potential inventory risks and make more informed decisions about future purchases.
+By combining sales and purchase information with current stock calculations, store owners can identify potential inventory risks and make more informed decisions about future purchases.
 
 ## 🧠 Skills Demonstrated
 
-- Data Cleaning
+- Data Quality Checks
 - Data Modelling
 - SQL Queries
 - Data Aggregation
 - Python Data Analysis
-- Pandas and NumPy
+- Pandas
 - Inventory Analysis
 - Sales Performance Analysis
 - Business Problem Solving
 - Power BI Dashboard Development
+
+## ▶️ How to Run
+
+1. Download or clone this repository.
+2. **Python:** run `pip install pandas`, then `python inventory_analysis.py`.
+3. **SQL:** run the `CREATE` statements in `Inventory_Analysis.sql`, import the four CSV files (products first), then run the queries.
+4. **Excel and Power BI:** open `Inventory_Analysis.xlsx` and `Inventory_Analysis.pbix`. The data is already loaded.
 
 ## 👨‍💻 Author
 
